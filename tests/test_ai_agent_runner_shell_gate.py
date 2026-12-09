@@ -110,7 +110,7 @@ _REFUSED = [
     # script's getopt_long takes any unique prefix of `--command`
     "script --comm='git push' /dev/null",
     "script --c='gh pr comment 1 --body x' /dev/null",
-    "script --comma 'git push' /dev/null",
+    "script --comma 'GH_TOKEN=x gh pr merge 1' /dev/null",
     # getopt reads a value glued to `-c`
     "script -c'git push' /dev/null",
     "script -qc'gh pr ready 1' /dev/null",
